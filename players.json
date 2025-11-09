@@ -1,0 +1,153 @@
+[
+  {
+    "playerId": "P001",
+    "name": "Virat Kohli",
+    "country": "India",
+    "image": "https://img.cricketworld.com/images/f-203575/virat-kohli.jpg",
+    "role": "Batsman",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Medium",
+    "biddingPrice": 8500000
+  },
+  {
+    "playerId": "P002",
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "image": "https://img.cricketworld.com/images/f-204193/jasprit-bumrah.jpg",
+    "role": "Bowler",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Fast",
+    "biddingPrice": 7000000
+  },
+  {
+    "playerId": "P003",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "image": "https://img.cricketworld.com/images/f-204307/babar-azam.jpg",
+    "role": "Batsman",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 7500000
+  },
+  {
+    "playerId": "P004",
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "image": "https://img.cricketworld.com/images/f-203617/shakib-al-hasan.jpg",
+    "role": "All-Rounder",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Slow-Left-Arm-Orthodox",
+    "biddingPrice": 6500000
+  },
+  {
+    "playerId": "P005",
+    "name": "Jos Buttler",
+    "country": "England",
+    "image": "https://img.cricketworld.com/images/f-203571/jos-buttler.jpg",
+    "role": "Wicket-Keeper",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 7200000
+  },
+  {
+    "playerId": "P006",
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "image": "https://img.cricketworld.com/images/f-203619/mitchell-starc.jpg",
+    "role": "Bowler",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Left-Arm-Fast",
+    "biddingPrice": 6800000
+  },
+  {
+    "playerId": "P007",
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "image": "https://img.cricketworld.com/images/f-203612/kane-williamson.jpg",
+    "role": "Batsman",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 7300000
+  },
+  {
+    "playerId": "P008",
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "image": "https://img.cricketworld.com/images/f-203616/rashid-khan.jpg",
+    "role": "Bowler",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Leg-Break",
+    "biddingPrice": 6000000
+  },
+  {
+    "playerId": "P009",
+    "name": "David Warner",
+    "country": "Australia",
+    "image": "https://img.cricketworld.com/images/f-203621/david-warner.jpg",
+    "role": "Batsman",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Right-Arm-Leg-Break",
+    "biddingPrice": 7100000
+  },
+  {
+    "playerId": "P010",
+    "name": "Kagiso Rabada",
+    "country": "South Africa",
+    "image": "https://img.cricketworld.com/images/f-203615/kagiso-rabada.jpg",
+    "role": "Bowler",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Fast",
+    "biddingPrice": 6400000
+  },
+  {
+    "playerId": "P011",
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "image": "https://img.cricketworld.com/images/f-203602/glenn-maxwell.jpg",
+    "role": "All-Rounder",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 6700000
+  },
+  {
+    "playerId": "P012",
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "image": "https://img.cricketworld.com/images/f-203594/quinton-de-kock.jpg",
+    "role": "Wicket-Keeper",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 6900000
+  },
+  {
+    "playerId": "P013",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "image": "https://img.cricketworld.com/images/f-203568/trent-boult.jpg",
+    "role": "Bowler",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Left-Arm-Fast-Medium",
+    "biddingPrice": 6300000
+  },
+  {
+    "playerId": "P014",
+    "name": "Rohit Sharma",
+    "country": "India",
+    "image": "https://img.cricketworld.com/images/f-203618/rohit-sharma.jpg",
+    "role": "Batsman",
+    "battingType": "Right-Hand-Bat",
+    "bowlingType": "Right-Arm-Off-Break",
+    "biddingPrice": 8000000
+  },
+  {
+    "playerId": "P015",
+    "name": "Ben Stokes",
+    "country": "England",
+    "image": "https://img.cricketworld.com/images/f-203620/ben-stokes.jpg",
+    "role": "All-Rounder",
+    "battingType": "Left-Hand-Bat",
+    "bowlingType": "Right-Arm-Fast-Medium",
+    "biddingPrice": 7400000
+  }
+]
+

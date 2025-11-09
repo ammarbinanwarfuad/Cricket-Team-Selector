@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Team Selector - Build Your Ultimate Team</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <img src="assets/logo.png" alt="BPL Logo">
+                </div>
+                <div class="nav-links">
+                    <a href="#" class="nav-link">Home</a>
+                    <a href="#" class="nav-link">Fixture</a>
+                    <a href="#" class="nav-link">Teams</a>
+                    <a href="#" class="nav-link">Schedules</a>
+                </div>
+                <div class="coin-display">
+                    <span id="coinAmount">0</span> Coin
+                    <i class="fas fa-coins"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <div class="banner-content">
+                <img src="assets/banner-main.png" alt="Cricket" class="banner-image">
+                <h1>Assemble Your Ultimate Cricket Team</h1>
+                <p class="banner-text">Beyond Boundaries Beyond Limits</p>
+                <button class="btn-primary" id="claimCreditBtn">
+                    <span class="btn-border"></span>
+                    Get Virtual Coins
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Section -->
+    <main class="main-section">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2 id="sectionTitle">Available Players</h2>
+                <div class="toggle-buttons">
+                    <button class="toggle-btn active" id="availableBtn">Available</button>
+                    <button class="toggle-btn" id="selectedBtn">
+                        Selected (<span id="selectedCount">0</span>)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Available Players Section -->
+            <div id="availablePlayers" class="players-grid">
+                <!-- Players will be loaded dynamically -->
+            </div>
+
+            <!-- Selected Players Section -->
+            <div id="selectedPlayers" class="selected-section hidden">
+                <div class="selected-players-list">
+                    <!-- Selected players will appear here -->
+                </div>
+                <button class="btn-add-more" id="addMoreBtn">
+                    <span class="btn-border"></span>
+                    Add More Player
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <h2>Subscribe to our Newsletter</h2>
+                    <p>Get the latest updates and news right in your inbox!</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="emailInput" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                    <p style="font-size: 0.85rem; color: #666; margin-top: 0.75rem; text-align: center;">
+                        <small>We respect your privacy. Email is stored locally in your browser only.</small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                <img src="assets/logo-footer.png" alt="BPL Logo">
+            </div>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Us</h3>
+                    <p>This is an educational web development project for learning purposes. Build and manage your virtual cricket team with interactive features.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Subscribe</h3>
+                    <p>Subscribe to our newsletter for the latest updates.</p>
+                    <form class="footer-subscribe">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit" class="btn-subscribe">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cricket Team Builder. All Rights Reserved.</p>
+                <p style="margin-top: 0.5rem; font-size: 0.85rem; color: #999;">
+                    <small>This is an educational project for learning web development. Not affiliated with any commercial fantasy sports platform.</small>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
